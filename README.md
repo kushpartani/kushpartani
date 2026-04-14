@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Kush 👋
 
-<!--
-**kushpartani/kushpartani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student at MIT-WPU  
+💻 Aspiring Software Engineer  
+📊 Learning Data Analytics & AI/ML  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- C++
+- Python
+- Data Structures & Algorithms
+- MySQL
+
+---
+
+## 📌 Projects
+- System Health Monitor  
+- AI Test Generator  
+- DSA Toolkit  
+
+---
+
+## 🌱 Currently Learning
+- DSA in C++
+- Machine Learning
+- Backend Development
+
+---
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/kush-partani-2556bb314/
